@@ -12,13 +12,13 @@ Esta es la Wiki oficial de Fashtoll, un proyecto de la startup Ceiba con fines a
 
 ## índice
 - [Visión General del Proyecto](https://github.com/puj-course/FIS_2610_3513_G4/wiki/Visi%C3%B3n-General-del-Proyecto)
-- [Gestión de Requerimientos](https://github.com/puj-course/FIS_2610_3513_G4/wiki/Gesti%C3%B3n-de-Requerimientos)
-- [Arquitectura y Diseño](https://github.com/puj-course/FIS_2610_3513_G4/wiki/Arquitectura-y-Dise%C3%B1o)
-- [Componentes y Tecnologías](https://github.com/puj-course/FIS_2610_3513_G4/wiki/Componentes-y-Tecnolog%C3%ADas)
-- [Diagramas del Sistema](https://github.com/puj-course/FIS_2610_3513_G4/wiki/Diagramas-del-Sistema)
-- [Modelo de Inteligencia Artificial](https://github.com/puj-course/FIS_2610_3513_G4/wiki/Modelo-de-Inteligencia-Artificial)
-- [DevOps y Automatización](https://github.com/puj-course/FIS_2610_3513_G4/wiki/DevOps-y-Automatizaci%C3%B3n)
-- [Métricas de Calidad](https://github.com/puj-course/FIS_2610_3513_G4/wiki/M%C3%A9tricas-de-Calidad)
+- [Gestión de Requerimientos](https://github.com/puj-course/FIS_2610_3513_G4/wiki/Gesti%C3%B3n-de-Requerimientos) - Próximamente
+- [Arquitectura y Diseño](https://github.com/puj-course/FIS_2610_3513_G4/wiki/Arquitectura-y-Dise%C3%B1o) - Próximamente
+- [Componentes y Tecnologías](https://github.com/puj-course/FIS_2610_3513_G4/wiki/Componentes-y-Tecnolog%C3%ADas) - Próximamente
+- [Diagramas del Sistema](https://github.com/puj-course/FIS_2610_3513_G4/wiki/Diagramas-del-Sistema) - Próximamente
+- [Modelo de Inteligencia Artificial](https://github.com/puj-course/FIS_2610_3513_G4/wiki/Modelo-de-Inteligencia-Artificial) - Próximamente
+- [DevOps y Automatización](https://github.com/puj-course/FIS_2610_3513_G4/wiki/DevOps-y-Automatizaci%C3%B3n) - Próximamente
+- [Métricas de Calidad](https://github.com/puj-course/FIS_2610_3513_G4/wiki/M%C3%A9tricas-de-Calidad) - Próximamente
 
 ---
 
